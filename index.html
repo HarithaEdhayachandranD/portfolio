@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Haritha - Computer Science Student building practical digital solutions. View portfolio, skills, projects, and get in touch.">
+  <title>Haritha | CS Student &amp; Developer</title>
+  
+  <!-- Inter & Plus Jakarta Sans typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Full-Screen Scene Presentation Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Fixed Minimal Header -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#scene-01" class="nav-logo" aria-label="Haritha Home">HARITHA</a>
+      
+      <nav class="nav-menu" id="nav-menu" aria-label="Main Navigation">
+        <a href="#scene-02" class="nav-link">ABOUT</a>
+        <a href="#scene-03" class="nav-link">SKILLS</a>
+        <a href="#scene-04" class="nav-link">PROJECTS</a>
+        <a href="#scene-05" class="nav-link">CONTACT</a>
+      </nav>
+
+      <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle Navigation Menu" aria-expanded="false">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="4" y1="8" x2="20" y2="8"></line>
+          <line x1="4" y1="16" x2="20" y2="16"></line>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- Fixed Subtle Scene Progress Indicator (01 / 05) -->
+  <div class="scene-progress" id="scene-progress">
+    <span id="current-scene-num">01</span> / 05
+  </div>
+
+  <main class="scenes-container">
+
+    <!-- SCENE 01 — HERO -->
+    <section id="scene-01" class="scene hero-scene" data-scene="01">
+      <div class="scene-inner hero-inner">
+        <span class="hero-eyebrow">COMPUTER SCIENCE STUDENT</span>
+        <h1 class="hero-title">Hi, I'm Haritha.</h1>
+        <p class="hero-statement">
+          I build practical digital solutions and enjoy turning ideas into working products.
+        </p>
+        <div class="hero-actions">
+          <a href="#scene-04" class="btn-text-link">View My Work →</a>
+          <a href="#scene-05" class="btn-text-link">Contact Me →</a>
+        </div>
+
+        <!-- Subtle Animated Scroll Indicator -->
+        <div class="hero-scroll-hint">
+          <span class="hint-text">SCROLL TO EXPLORE</span>
+          <svg class="hint-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="12" y1="5" x2="12" y2="19"></line>
+            <polyline points="19 12 12 19 5 12"></polyline>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- SCENE 02 — ABOUT -->
+    <section id="scene-02" class="scene about-scene" data-scene="02">
+      <div class="scene-inner about-inner">
+        <div class="scene-num-badge">01</div>
+        <h2 class="scene-heading">ABOUT ME</h2>
+        
+        <p class="about-statement">
+          I'm a Computer Science student who enjoys building practical solutions and learning how technology can solve real problems.
+        </p>
+        
+        <p class="about-support">
+          Whether designing responsive interfaces or engineering backend logic and databases, I focus on crafting software that solves tangible problems seamlessly with clean practices and continuous growth.
+        </p>
+
+        <div class="about-keywords">
+          <span>PROBLEM SOLVING</span>
+          <span class="sep">•</span>
+          <span>WEB DEVELOPMENT</span>
+          <span class="sep">•</span>
+          <span>PROJECT BUILDING</span>
+          <span class="sep">•</span>
+          <span>CONTINUOUS LEARNING</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- SCENE 03 — SKILLS -->
+    <section id="scene-03" class="scene skills-scene" data-scene="03">
+      <div class="scene-inner skills-inner">
+        <div class="scene-num-badge">02</div>
+        <h2 class="scene-heading">SKILLS</h2>
+
+        <div class="skills-rows-wrapper">
+          <div class="skill-category-row">
+            <span class="cat-label">PROGRAMMING</span>
+            <span class="cat-items">Java · C · Python · JavaScript</span>
+          </div>
+
+          <div class="skill-category-row">
+            <span class="cat-label">FRONTEND</span>
+            <span class="cat-items">HTML · CSS · React · Tailwind CSS</span>
+          </div>
+
+          <div class="skill-category-row">
+            <span class="cat-label">BACKEND</span>
+            <span class="cat-items">Node.js · Express.js · Django</span>
+          </div>
+
+          <div class="skill-category-row">
+            <span class="cat-label">DATABASE</span>
+            <span class="cat-items">MySQL · MongoDB</span>
+          </div>
+
+          <div class="skill-category-row">
+            <span class="cat-label">TOOLS</span>
+            <span class="cat-items">Git · GitHub · VS Code</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SCENE 04 — PROJECTS (Sequential Full-Screen Project Cards) -->
+    <section id="scene-04" class="scene projects-scene" data-scene="04">
+      <div class="scene-inner projects-inner">
+        
+        <div class="projects-intro-header">
+          <div class="scene-num-badge">03</div>
+          <h2 class="scene-heading">SELECTED PROJECTS</h2>
+        </div>
+
+        <div class="projects-sequence">
+
+          <!-- PROJECT 01: RetroBoard -->
+          <article class="project-showcase-item project-retroboard">
+            <div class="pj-text-col">
+              <span class="pj-seq-num">01 / 03</span>
+              <h3 class="pj-title">RETROBOARD</h3>
+              <p class="pj-description">
+                A collaborative retrospective platform for teams to share feedback, vote on discussion points, assign action items, and summarize sessions seamlessly.
+              </p>
+              <div class="pj-stack">
+                <span>React</span> · <span>Node.js</span> · <span>Express</span> · <span>Prisma</span> · <span>MySQL</span> · <span>Socket.io</span>
+              </div>
+              <div class="pj-links">
+                <!-- EDITABLE PLACEHOLDER LINK -->
+                <a href="https://github.com/YOUR_GITHUB_USERNAME/retroboard" target="_blank" rel="noopener noreferrer" class="btn-text-link">GitHub →</a>
+                <!-- EDITABLE PLACEHOLDER LINK -->
+                <a href="https://retroboard-demo-placeholder.com" target="_blank" rel="noopener noreferrer" class="btn-text-link">Live Demo ↗</a>
+              </div>
+            </div>
+
+            <div class="pj-visual-col">
+              <div class="clean-ui-frame accent-blue-violet">
+                <div class="frame-bar">
+                  <span class="bar-dot"></span>
+                  <span class="frame-url">retroboard.app</span>
+                </div>
+                <div class="frame-body body-retroboard">
+                  <div class="ui-col"><span class="ui-tag tag-violet">START</span><div class="ui-card">Pre-commit checks</div></div>
+                  <div class="ui-col"><span class="ui-tag tag-pink">STOP</span><div class="ui-card">Skipping sync notes</div></div>
+                  <div class="ui-col"><span class="ui-tag tag-blue">CONTINUE</span><div class="ui-card">Pair programming</div></div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- PROJECT 02: EMI Management (Reversed Layout) -->
+          <article class="project-showcase-item project-emi layout-reversed">
+            <div class="pj-text-col">
+              <span class="pj-seq-num">02 / 03</span>
+              <h3 class="pj-title">EMI MANAGEMENT</h3>
+              <p class="pj-description">
+                A practical application for organizing and tracking loan schedules, monthly EMI commitments, interest breakdowns, and payment deadlines.
+              </p>
+              <div class="pj-stack">
+                <span>Java</span> · <span>HTML5/CSS3</span> · <span>JavaScript</span> · <span>MySQL</span>
+              </div>
+              <div class="pj-links">
+                <!-- EDITABLE PLACEHOLDER LINK -->
+                <a href="https://github.com/YOUR_GITHUB_USERNAME/emi-management" target="_blank" rel="noopener noreferrer" class="btn-text-link">GitHub →</a>
+              </div>
+            </div>
+
+            <div class="pj-visual-col">
+              <div class="clean-ui-frame accent-mint">
+                <div class="frame-bar">
+                  <span class="bar-dot"></span>
+                  <span class="frame-url">finance.local</span>
+                </div>
+                <div class="frame-body body-finance">
+                  <div class="fin-stat-line"><span>Education Loan</span><span class="stat-highlight">65% Paid</span></div>
+                  <div class="fin-bar"><div class="fin-bar-fill" style="width: 65%;"></div></div>
+                  <div class="fin-list">
+                    <div class="fin-item"><span>Installment #12</span><span class="status-paid">Paid ($450.00)</span></div>
+                    <div class="fin-item"><span>Installment #13</span><span class="status-due">Due Oct 15</span></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- PROJECT 03: Warehouse Inventory Management -->
+          <article class="project-showcase-item project-warehouse">
+            <div class="pj-text-col">
+              <span class="pj-seq-num">03 / 03</span>
+              <h3 class="pj-title">WAREHOUSE INVENTORY</h3>
+              <p class="pj-description">
+                An application for organizing warehouse inventory, tracking products, stock quantities, rack locations, and automated stock level alerts.
+              </p>
+              <div class="pj-stack">
+                <span>Python</span> · <span>Django</span> · <span>Bootstrap/CSS</span> · <span>MySQL</span>
+              </div>
+              <div class="pj-links">
+                <!-- EDITABLE PLACEHOLDER LINK -->
+                <a href="https://github.com/YOUR_GITHUB_USERNAME/warehouse-inventory" target="_blank" rel="noopener noreferrer" class="btn-text-link">GitHub →</a>
+              </div>
+            </div>
+
+            <div class="pj-visual-col">
+              <div class="clean-ui-frame accent-peach">
+                <div class="frame-bar">
+                  <span class="bar-dot"></span>
+                  <span class="frame-url">inventory.internal</span>
+                </div>
+                <div class="frame-body body-inventory">
+                  <div class="inv-row"><span>Microcontrollers (MCU-X)</span><span class="stock-badge in-stock">142 In Stock</span></div>
+                  <div class="inv-row"><span>OLED Display Modules</span><span class="stock-badge low-stock">8 Low Stock</span></div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- SCENE 05 — CONTACT (Quiet Final Scene) -->
+    <section id="scene-05" class="scene contact-scene" data-scene="05">
+      <div class="scene-inner contact-inner">
+        <div class="scene-num-badge">04</div>
+        <span class="contact-eyebrow">LET'S CONNECT</span>
+        <h2 class="contact-statement">Contact ..</h2>
+        <p class="contact-sub">
+          Have a project in mind or want to talk tech? I'd love to hear from you.
+        </p>
+
+        <div class="contact-direct-stack">
+          <a href="mailto:haritha.e2024cse@sece.ac.in" class="direct-contact-item">
+            <span class="d-label">EMAIL</span>
+            <span class="d-val">haritha.e2024cse@sece.ac.in</span>
+          </a>
+
+          <a href="tel:6383299358" class="direct-contact-item">
+            <span class="d-label">PHONE</span>
+            <span class="d-val">6383299358</span>
+          </a>
+        </div>
+
+        <p class="thanks-note">Thanks for stopping by!</p>
+
+        <footer class="scene-footer">
+          <span>© 2026 Haritha. Computer Science Student.</span>
+        </footer>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Interaction Script -->
+  <script src="script.js"></script>
+</body>
+</html>
