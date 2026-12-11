@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-label="ProcureSense supplier risk and delivery dashboard">
+  <rect width="1600" height="900" fill="#f5f5f2"/>
+  <rect width="1600" height="76" fill="#fff"/><path d="M0 76h1600" stroke="#e5e5e0"/>
+  <text x="72" y="48" fill="#171717" font-family="Arial, sans-serif" font-size="24" font-weight="700">ProcureSense</text>
+  <text x="1290" y="46" fill="#777770" font-family="Arial, sans-serif" font-size="14">SUPPLIER INTELLIGENCE</text>
+  <text x="90" y="144" fill="#171717" font-family="Arial, sans-serif" font-size="34" font-weight="700">Procurement overview</text>
+  <text x="90" y="180" fill="#85857e" font-family="Arial, sans-serif" font-size="16">Risk signals and delivery outlook across your suppliers</text>
+  <g fill="#fff" stroke="#e1e1dc">
+    <rect x="90" y="220" width="330" height="150" rx="18"/><rect x="445" y="220" width="330" height="150" rx="18"/><rect x="800" y="220" width="330" height="150" rx="18"/><rect x="1155" y="220" width="355" height="150" rx="18"/>
+  </g>
+  <g fill="#85857e" font-family="Arial, sans-serif" font-size="14"><text x="120" y="260">SUPPLIERS TRACKED</text><text x="475" y="260">SUPPLIER RISK</text><text x="830" y="260">ON-TIME DELIVERY</text><text x="1185" y="260">POTENTIAL SAVINGS</text></g>
+  <g fill="#171717" font-family="Arial, sans-serif" font-size="38" font-weight="700"><text x="120" y="322">128</text><text x="475" y="322">Low</text><text x="830" y="322">94.8%</text><text x="1185" y="322">$42,800</text></g>
+  <rect x="90" y="400" width="860" height="420" rx="18" fill="#fff" stroke="#e1e1dc"/>
+  <text x="125" y="450" fill="#171717" font-family="Arial, sans-serif" font-size="21" font-weight="700">Delivery performance</text>
+  <text x="125" y="480" fill="#85857e" font-family="Arial, sans-serif" font-size="14">Predicted on-time deliveries · next 8 weeks</text>
+  <path d="M145 735H900M145 665H900M145 595H900M145 525H900" stroke="#ededE9"/>
+  <path d="M155 690 C250 675 270 640 350 650 S465 590 540 615 S665 560 735 575 S830 520 890 538" fill="none" stroke="#292927" stroke-width="4"/>
+  <path d="M155 710 C250 700 275 675 350 682 S465 645 540 658 S665 620 735 630 S830 595 890 603" fill="none" stroke="#aaa9a2" stroke-width="3" stroke-dasharray="8 8"/>
+  <rect x="980" y="400" width="530" height="420" rx="18" fill="#fff" stroke="#e1e1dc"/>
+  <text x="1015" y="450" fill="#171717" font-family="Arial, sans-serif" font-size="21" font-weight="700">Recommended suppliers</text>
+  <g font-family="Arial, sans-serif">
+    <text x="1015" y="512" fill="#171717" font-size="17" font-weight="600">Northstar Components</text><text x="1015" y="538" fill="#85857e" font-size="13">Low risk · 3 day lead time</text><text x="1455" y="522" fill="#171717" font-size="16" font-weight="700" text-anchor="end">96</text><path d="M1015 562h455" stroke="#ecece7"/>
+    <text x="1015" y="610" fill="#171717" font-size="17" font-weight="600">Meridian Supply Co.</text><text x="1015" y="636" fill="#85857e" font-size="13">Low risk · 5 day lead time</text><text x="1455" y="620" fill="#171717" font-size="16" font-weight="700" text-anchor="end">91</text><path d="M1015 660h455" stroke="#ecece7"/>
+    <text x="1015" y="708" fill="#171717" font-size="17" font-weight="600">Apex Industrial</text><text x="1015" y="734" fill="#85857e" font-size="13">Moderate risk · 4 day lead time</text><text x="1455" y="718" fill="#171717" font-size="16" font-weight="700" text-anchor="end">84</text>
+  </g>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1175 588" role="img" aria-label="RetroBoard teams with Core Product and Design teams">
+  <image href="retroboard-teams-source.png" width="1175" height="588" />
+  <rect x="154" y="261" width="390" height="40" rx="2" fill="#fff" />
+  <text x="159" y="290" fill="#111" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="600">Core Product Team</text>
+  <rect x="154" y="385" width="390" height="40" rx="2" fill="#fff" />
+  <text x="159" y="414" fill="#111" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="600">Design &amp; Engineering</text>
+</svg>

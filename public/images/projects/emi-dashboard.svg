@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-label="EMI management dashboard with due payments and repayment history">
+  <rect width="1600" height="900" fill="#f5f5f2"/>
+  <rect width="1600" height="76" fill="#fff"/><path d="M0 76h1600" stroke="#e5e5e0"/>
+  <text x="72" y="48" fill="#171717" font-family="Arial, sans-serif" font-size="24" font-weight="700">EMI Manager</text>
+  <text x="1310" y="46" fill="#777770" font-family="Arial, sans-serif" font-size="14">PAYMENTS · OVERVIEW</text>
+  <text x="90" y="144" fill="#171717" font-family="Arial, sans-serif" font-size="34" font-weight="700">Your repayment overview</text>
+  <text x="90" y="180" fill="#85857e" font-family="Arial, sans-serif" font-size="16">Keep every loan and upcoming installment in view</text>
+  <g fill="#fff" stroke="#e1e1dc"><rect x="90" y="220" width="430" height="155" rx="18"/><rect x="550" y="220" width="430" height="155" rx="18"/><rect x="1010" y="220" width="500" height="155" rx="18"/></g>
+  <g fill="#85857e" font-family="Arial, sans-serif" font-size="14"><text x="125" y="263">TOTAL OUTSTANDING</text><text x="585" y="263">MONTHLY EMI</text><text x="1045" y="263">NEXT PAYMENT</text></g>
+  <g fill="#171717" font-family="Arial, sans-serif" font-size="38" font-weight="700"><text x="125" y="325">₹4,82,000</text><text x="585" y="325">₹18,450</text><text x="1045" y="325">₹6,200</text></g>
+  <text x="1045" y="350" fill="#85857e" font-family="Arial, sans-serif" font-size="13">Due 18 June · Home loan</text>
+  <rect x="90" y="410" width="930" height="410" rx="18" fill="#fff" stroke="#e1e1dc"/>
+  <text x="125" y="460" fill="#171717" font-family="Arial, sans-serif" font-size="21" font-weight="700">Active loans</text>
+  <g font-family="Arial, sans-serif"><text x="125" y="515" fill="#85857e" font-size="12" letter-spacing="1">LOAN</text><text x="520" y="515" fill="#85857e" font-size="12" letter-spacing="1">BALANCE</text><text x="705" y="515" fill="#85857e" font-size="12" letter-spacing="1">PROGRESS</text><text x="910" y="515" fill="#85857e" font-size="12" letter-spacing="1">NEXT DUE</text></g>
+  <path d="M125 535h850M125 638h850M125 741h850" stroke="#ecece7"/>
+  <g fill="#171717" font-family="Arial, sans-serif" font-size="16"><text x="125" y="580" font-weight="600">Home loan</text><text x="520" y="580">₹3,60,000</text><text x="910" y="580">18 Jun</text><text x="125" y="683" font-weight="600">Education loan</text><text x="520" y="683">₹94,000</text><text x="910" y="683">24 Jun</text><text x="125" y="786" font-weight="600">Two-wheeler loan</text><text x="520" y="786">₹28,000</text><text x="910" y="786">02 Jul</text></g>
+  <g fill="#e5e5e0"><rect x="705" y="566" width="150" height="8" rx="4"/><rect x="705" y="669" width="150" height="8" rx="4"/><rect x="705" y="772" width="150" height="8" rx="4"/></g>
+  <g fill="#343431"><rect x="705" y="566" width="96" height="8" rx="4"/><rect x="705" y="669" width="63" height="8" rx="4"/><rect x="705" y="772" width="112" height="8" rx="4"/></g>
+  <rect x="1050" y="410" width="460" height="410" rx="18" fill="#fff" stroke="#e1e1dc"/><text x="1085" y="460" fill="#171717" font-family="Arial, sans-serif" font-size="21" font-weight="700">Payment activity</text>
+  <path d="M1115 515v250" stroke="#d8d8d3" stroke-width="2"/>
+  <g font-family="Arial, sans-serif"><circle cx="1115" cy="545" r="7" fill="#171717"/><text x="1140" y="542" fill="#171717" font-size="16" font-weight="600">Home loan installment</text><text x="1140" y="567" fill="#85857e" font-size="13">Paid · 18 May</text><text x="1465" y="550" fill="#171717" font-size="15" text-anchor="end">₹6,200</text><circle cx="1115" cy="640" r="7" fill="#777770"/><text x="1140" y="637" fill="#171717" font-size="16" font-weight="600">Education loan installment</text><text x="1140" y="662" fill="#85857e" font-size="13">Paid · 24 May</text><text x="1465" y="645" fill="#171717" font-size="15" text-anchor="end">₹8,750</text><circle cx="1115" cy="735" r="7" fill="#aaa9a2"/><text x="1140" y="732" fill="#171717" font-size="16" font-weight="600">Two-wheeler installment</text><text x="1140" y="757" fill="#85857e" font-size="13">Paid · 02 Jun</text><text x="1465" y="740" fill="#171717" font-size="15" text-anchor="end">₹3,500</text></g>
+</svg>
